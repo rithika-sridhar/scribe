@@ -1,11 +1,11 @@
-# Annotation Suite
+# Scribe
 
 A full-stack, production-grade annotation platform supporting SWE, RLHF, multilingual, and media annotation workflows.
 
 ## Architecture
 
 ```
-annotation-suite/
+scribe/
 ├── frontend/        # React + TypeScript + Vite + TailwindCSS
 ├── backend/         # Node.js + Express + JWT Auth
 ├── database/        # MongoDB schemas and seed data

@@ -5,7 +5,7 @@
 import mongoose from 'mongoose'
 import bcrypt from 'bcryptjs'
 
-const MONGODB_URI = process.env.MONGODB_URI ?? 'mongodb://localhost:27017/annotation-suite'
+const MONGODB_URI = process.env.MONGODB_URI ?? 'mongodb://localhost:27017/scribe'
 
 async function seed() {
   await mongoose.connect(MONGODB_URI)

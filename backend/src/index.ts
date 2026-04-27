@@ -25,7 +25,7 @@ app.get('/api/health', (_req, res) => {
 })
 
 // Connect to MongoDB
-const mongoUri = process.env.MONGODB_URI ?? 'mongodb://localhost:27017/annotation-suite'
+const mongoUri = process.env.MONGODB_URI ?? 'mongodb://localhost:27017/scribe'
 
 mongoose
   .connect(mongoUri)
